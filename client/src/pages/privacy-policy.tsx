@@ -100,7 +100,7 @@ export default function PrivacyPolicyPage() {
           <p className="mb-3">
             If you have questions about this Privacy Policy, contact us at{" "}
             <a href="mailto:jessydpritchett@gmail.com" className="underline">jessydpritchett@gmail.com</a> or call{" "}
-            <a href="tel:4177661819" className="underline">(417) 766-1819</a>.
+            <a href="tel:4172588881" className="underline">(417) 258-8881</a>.
           </p>
         </div>
       </main>

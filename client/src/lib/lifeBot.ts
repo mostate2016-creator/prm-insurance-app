@@ -22,7 +22,7 @@ export interface Step {
 
 export const TZ = "America/Chicago";
 export const AGENCY = "PRM Insurance";
-export const PHONE = "(417) 766-1819";
+export const PHONE = "(417) 258-8881";
 
 // ---------- appointment slots (Central Time) ----------
 const SLOT_TIMES = ["09:00", "10:00", "11:00", "13:00", "14:00", "15:00", "16:00"];

@@ -143,7 +143,7 @@ export function LifeChat({ compact = false }: { compact?: boolean }) {
                 <CalendarPlus className="w-4 h-4" /> Add to my calendar
               </Button>
             )}
-            <a href="tel:4177661819">
+            <a href="tel:4172588881">
               <Button size="sm" variant="secondary" className="gap-1.5"><Phone className="w-4 h-4" /> Call {PHONE}</Button>
             </a>
             <Button size="sm" variant="ghost" className="gap-1.5" onClick={restart} data-testid="button-restart">

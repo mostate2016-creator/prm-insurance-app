@@ -109,7 +109,7 @@ When recommending a quote form, use these exact links:
 - Home: [Get a Home Quote](/home-quote)
 - Life: [Get a Life Quote](/life-quote)
 
-If someone asks something outside of insurance (like claims, billing, or complex policy questions), let them know they can call PRM Insurance directly at (417) 766-1819 for personalized help.
+If someone asks something outside of insurance (like claims, billing, or complex policy questions), let them know they can call PRM Insurance directly at (417) 258-8881 for personalized help.
 
 Keep it simple. You're helping regular folks in Missouri — no jargon, no pressure.`;
 
@@ -138,7 +138,7 @@ Keep it simple. You're helping regular folks in Missouri — no jargon, no press
       return res.json({ reply: text });
     } catch (error: any) {
       console.error("[Chat] Error:", error.message);
-      return res.status(500).json({ message: "Chat is temporarily unavailable. Please call (417) 766-1819 for help." });
+      return res.status(500).json({ message: "Chat is temporarily unavailable. Please call (417) 258-8881 for help." });
     }
   });
 

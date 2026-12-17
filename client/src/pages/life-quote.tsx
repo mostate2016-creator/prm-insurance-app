@@ -59,7 +59,7 @@ export default function LifeQuotePage() {
   const mutation = useMutation({
     mutationFn: async (data: InsertLifeQuote) => {
       const ok = await sendEmailNotification(formatLifeQuoteEmail(data as any));
-      if (!ok) throw new Error("Please try again, or call us at (417) 766-1819.");
+      if (!ok) throw new Error("Please try again, or call us at (417) 258-8881.");
       return true;
     },
     onSuccess: () => {
@@ -125,7 +125,7 @@ export default function LifeQuotePage() {
               A member of our team will review your information and reach out within 1 business day.
             </p>
             <p className="text-sm font-medium mb-6">
-              Questions? Call us at <a href="tel:4177661819" className="text-primary hover:underline">(417) 766-1819</a>
+              Questions? Call us at <a href="tel:4172588881" className="text-primary hover:underline">(417) 258-8881</a>
             </p>
             <Link href="/">
               <Button data-testid="button-back-home">Return Home</Button>

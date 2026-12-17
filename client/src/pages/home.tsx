@@ -31,12 +31,12 @@ export default function HomePage() {
             </div>
           </div>
           <a
-            href="tel:4177661819"
+            href="tel:4172588881"
             className="flex items-center gap-2 text-sm font-medium text-primary"
             data-testid="link-phone"
           >
             <Phone className="w-4 h-4" />
-            <span className="hidden sm:inline">(417) 766-1819</span>
+            <span className="hidden sm:inline">(417) 258-8881</span>
           </a>
         </div>
       </header>
@@ -157,7 +157,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center">
           <p className="text-sm font-medium text-foreground mb-1">PRM Insurance</p>
           <p className="text-xs text-muted-foreground mb-1">
-            <a href="tel:4177661819" className="hover:underline">(417) 766-1819</a>
+            <a href="tel:4172588881" className="hover:underline">(417) 258-8881</a>
             {" · "}
             <a href="https://www.facebook.com/pritchettrm/" target="_blank" rel="noopener noreferrer" className="hover:underline">Facebook</a>
           </p>

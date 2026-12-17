@@ -41,7 +41,7 @@ export default function TermsPage() {
             <li>
               For help, reply <span className="font-medium">HELP</span> or email us at{" "}
               <a href="mailto:jessydpritchett@gmail.com" className="underline">jessydpritchett@gmail.com</a>. You can
-              also call us at <a href="tel:4177661819" className="underline">(417) 766-1819</a>.
+              also call us at <a href="tel:4172588881" className="underline">(417) 258-8881</a>.
             </li>
             <li>
               You can opt out at any time by replying <span className="font-medium">STOP</span>. After opting out,
@@ -86,7 +86,7 @@ export default function TermsPage() {
           <p className="mb-3">
             Questions about these terms? Contact us at{" "}
             <a href="mailto:jessydpritchett@gmail.com" className="underline">jessydpritchett@gmail.com</a> or call{" "}
-            <a href="tel:4177661819" className="underline">(417) 766-1819</a>.
+            <a href="tel:4172588881" className="underline">(417) 258-8881</a>.
           </p>
         </div>
       </main>

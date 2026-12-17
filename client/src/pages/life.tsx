@@ -12,8 +12,8 @@ export default function LifePage() {
           <Link href="/" className="flex items-center gap-2 text-sm text-muted-foreground">
             <ArrowLeft className="w-4 h-4" /> PRM Insurance
           </Link>
-          <a href="tel:4177661819" className="flex items-center gap-2 text-sm font-medium text-primary">
-            <Phone className="w-4 h-4" /> (417) 766-1819
+          <a href="tel:4172588881" className="flex items-center gap-2 text-sm font-medium text-primary">
+            <Phone className="w-4 h-4" /> (417) 258-8881
           </a>
         </div>
       </header>

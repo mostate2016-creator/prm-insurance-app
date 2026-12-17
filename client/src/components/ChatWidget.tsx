@@ -59,8 +59,8 @@ export function ChatWidget() {
                 <button onClick={() => go("/home-quote")} className="flex items-center gap-2 rounded-xl border border-border px-3.5 py-2.5 text-sm font-medium hover:bg-muted transition-colors text-left" data-testid="chat-option-home">
                   <Home className="w-4 h-4 shrink-0" /> Home insurance quote
                 </button>
-                <a href="tel:4177661819" className="flex items-center gap-2 rounded-xl border border-border px-3.5 py-2.5 text-sm font-medium hover:bg-muted transition-colors">
-                  <Phone className="w-4 h-4 shrink-0" /> Call us: (417) 766-1819
+                <a href="tel:4172588881" className="flex items-center gap-2 rounded-xl border border-border px-3.5 py-2.5 text-sm font-medium hover:bg-muted transition-colors">
+                  <Phone className="w-4 h-4 shrink-0" /> Call us: (417) 258-8881
                 </a>
               </div>
             </div>
