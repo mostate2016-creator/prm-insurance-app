@@ -1,7 +1,7 @@
 // Lead delivery. Primary: Web3Forms (set WEB3FORMS_KEY). Backup: FormSubmit.co.
 // The Web3Forms access key is public by design — it is an alias for LEAD_EMAIL.
 export const LEAD_EMAIL = "jpritchett2@farmersagent.com";
-export const WEB3FORMS_KEY = "";
+export const WEB3FORMS_KEY = "5a5c11a3-b681-459c-91ee-b2d11eec0f9f";
 
 async function viaWeb3Forms(data: { subject: string; fields: Record<string, string> }) {
   if (!WEB3FORMS_KEY) return false;
