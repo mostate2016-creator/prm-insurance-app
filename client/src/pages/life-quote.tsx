@@ -11,7 +11,6 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { apiRequest } from "@/lib/queryClient";
 import { sendEmailNotification, formatLifeQuoteEmail } from "@/lib/emailNotify";
 import { insertLifeQuoteSchema, type InsertLifeQuote } from "@shared/schema";
 import { PerplexityAttribution } from "@/components/PerplexityAttribution";
@@ -59,13 +58,12 @@ export default function LifeQuotePage() {
 
   const mutation = useMutation({
     mutationFn: async (data: InsertLifeQuote) => {
-      const res = await apiRequest("POST", "/api/quotes/life", { ...data, createdAt: new Date().toISOString() });
-      return res.json();
+      const ok = await sendEmailNotification(formatLifeQuoteEmail(data as any));
+      if (!ok) throw new Error("Please try again, or call us at (417) 766-1819.");
+      return true;
     },
-    onSuccess: (_data, variables) => {
+    onSuccess: () => {
       setSubmitted(true);
-      const emailData = formatLifeQuoteEmail(variables);
-      sendEmailNotification(emailData).catch(() => {});
     },
     onError: (err: Error) => {
       toast({

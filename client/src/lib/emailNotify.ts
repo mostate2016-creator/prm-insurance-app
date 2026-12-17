@@ -1,6 +1,7 @@
-// FormSubmit.co email notification — no API key required
-// Sends form data directly to jessydpritchett@gmail.com
-const FORMSUBMIT_URL = "https://formsubmit.co/ajax/jessydpritchett@gmail.com";
+// FormSubmit.co email notification — no API key required.
+// Change LEAD_EMAIL to send every lead (quotes + appointments) to a different inbox.
+export const LEAD_EMAIL = "jessydpritchett@gmail.com";
+const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
 
 export async function sendEmailNotification(data: {
   subject: string;
@@ -15,6 +16,7 @@ export async function sendEmailNotification(data: {
         _subject: data.subject,
         _template: "table",
         _captcha: "false",
+        ...(data.fields["Email"] ? { _replyto: data.fields["Email"] } : {}),
         ...data.fields,
       }),
     });

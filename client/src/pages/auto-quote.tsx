@@ -12,7 +12,6 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { apiRequest } from "@/lib/queryClient";
 import { sendEmailNotification, formatAutoQuoteEmail } from "@/lib/emailNotify";
 import { insertAutoQuoteSchema, type InsertAutoQuote } from "@shared/schema";
 import { PerplexityAttribution } from "@/components/PerplexityAttribution";
@@ -57,14 +56,12 @@ export default function AutoQuotePage() {
 
   const mutation = useMutation({
     mutationFn: async (data: InsertAutoQuote) => {
-      const res = await apiRequest("POST", "/api/quotes/auto", { ...data, createdAt: new Date().toISOString() });
-      return res.json();
+      const ok = await sendEmailNotification(formatAutoQuoteEmail(data as any));
+      if (!ok) throw new Error("Please try again, or call us at (417) 766-1819.");
+      return true;
     },
-    onSuccess: (_data, variables) => {
+    onSuccess: () => {
       setSubmitted(true);
-      // Send email notification (non-blocking)
-      const emailData = formatAutoQuoteEmail(variables);
-      sendEmailNotification(emailData).catch(() => {});
     },
     onError: (err: Error) => {
       toast({

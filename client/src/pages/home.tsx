@@ -109,7 +109,7 @@ export default function HomePage() {
             </Link>
 
             {/* Life Insurance Card */}
-            <Link href="/life-quote">
+            <Link href="/life">
               <Card className="group cursor-pointer transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 h-full">
                 <CardContent className="p-6 flex flex-col items-center text-center gap-4">
                   <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center">
@@ -122,7 +122,7 @@ export default function HomePage() {
                     </p>
                   </div>
                   <Button className="w-full mt-auto" data-testid="button-life-quote">
-                    Get Life Quote
+                    Book a Call or Fast Quote
                   </Button>
                 </CardContent>
               </Card>
