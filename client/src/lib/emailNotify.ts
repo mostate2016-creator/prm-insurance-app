@@ -1,6 +1,6 @@
 // FormSubmit.co email notification — no API key required.
 // Change LEAD_EMAIL to send every lead (quotes + appointments) to a different inbox.
-export const LEAD_EMAIL = "jessydpritchett@gmail.com";
+export const LEAD_EMAIL = "jpritchett2@farmersagent.com";
 const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
 
 export async function sendEmailNotification(data: {

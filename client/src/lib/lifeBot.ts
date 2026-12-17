@@ -410,8 +410,7 @@ export function leadEmail(a: Answers) {
         "Appointment": when,
         "Meeting type": a.meet,
         ...common,
-        "Add to Outlook (outlook.com)": outlookPersonalLink(a),
-        "Add to Outlook (Microsoft 365)": outlookWorkLink(a),
+        "Add to my Outlook calendar": outlookWorkLink(a),
       },
     };
   }
