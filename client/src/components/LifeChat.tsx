@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Send, RotateCcw, CalendarPlus, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { sendEmailNotification } from "@/lib/emailNotify";
+import { sendEmailNotification, mailtoFallback } from "@/lib/emailNotify";
 import {
   STEPS, PHONE, type Answers, displayAnswer, leadEmail, customerIcs, fmtDay, fmtTime,
 } from "@/lib/lifeBot";
@@ -116,8 +116,13 @@ export function LifeChat({ compact = false }: { compact?: boolean }) {
 
         {status === "error" && (
           <div className="bg-destructive/10 text-destructive rounded-xl px-3.5 py-3 text-sm space-y-2">
-            <p>Sorry, that didn't go through. Please try again, or call us at {PHONE}.</p>
-            <Button size="sm" onClick={() => submit(answers)} data-testid="button-retry-submit">Try again</Button>
+            <p>Sorry, that didn't go through. Tap below to send it from your email app instead, or call us at {PHONE}.</p>
+            <div className="flex flex-wrap gap-2">
+              <a href={mailtoFallback(leadEmail(answers))}>
+                <Button size="sm" data-testid="button-email-fallback">Send by email</Button>
+              </a>
+              <Button size="sm" variant="secondary" onClick={() => { setStatus("idle"); submit(answers); }} data-testid="button-retry-submit">Try again</Button>
+            </div>
           </div>
         )}
 

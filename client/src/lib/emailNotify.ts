@@ -1,38 +1,67 @@
-// FormSubmit.co email notification — no API key required.
-// Change LEAD_EMAIL to send every lead (quotes + appointments) to a different inbox.
+// Lead delivery. Primary: Web3Forms (set WEB3FORMS_KEY). Backup: FormSubmit.co.
+// The Web3Forms access key is public by design — it is an alias for LEAD_EMAIL.
 export const LEAD_EMAIL = "jpritchett2@farmersagent.com";
-const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${LEAD_EMAIL}`;
+export const WEB3FORMS_KEY = "";
+
+async function viaWeb3Forms(data: { subject: string; fields: Record<string, string> }) {
+  if (!WEB3FORMS_KEY) return false;
+  const res = await fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      access_key: WEB3FORMS_KEY,
+      subject: data.subject,
+      from_name: "prmins.com Leads",
+      ...(data.fields["Email"] ? { replyto: data.fields["Email"] } : {}),
+      ...data.fields,
+    }),
+  });
+  const result = await res.json();
+  return result.success === true || result.success === "true";
+}
+
+async function viaFormSubmit(data: { subject: string; fields: Record<string, string> }) {
+  const res = await fetch(`https://formsubmit.co/ajax/${LEAD_EMAIL}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      _subject: data.subject,
+      _template: "table",
+      _captcha: "false",
+      ...(data.fields["Email"] ? { _replyto: data.fields["Email"] } : {}),
+      ...data.fields,
+    }),
+  });
+  const result = await res.json();
+  return result.success === true || result.success === "true";
+}
+
+function withTimeout<T>(p: Promise<T>, ms: number, fallback: T): Promise<T> {
+  return Promise.race([p, new Promise<T>((r) => setTimeout(() => r(fallback), ms))]);
+}
 
 export async function sendEmailNotification(data: {
   subject: string;
   quoteType: string;
   fields: Record<string, string>;
 }) {
-  try {
-    const res = await fetch(FORMSUBMIT_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
-        _subject: data.subject,
-        _template: "table",
-        _captcha: "false",
-        ...(data.fields["Email"] ? { _replyto: data.fields["Email"] } : {}),
-        ...data.fields,
-      }),
-    });
-
-    const result = await res.json();
-    if (result.success) {
-      console.log("[Email] Notification sent successfully");
-      return true;
-    } else {
-      console.error("[Email] Failed:", result.message);
-      return false;
+  for (const send of [viaWeb3Forms, viaFormSubmit]) {
+    try {
+      if (await withTimeout(send(data), 15000, false)) return true;
+    } catch (e) {
+      console.error("[Email] send failed", e);
     }
-  } catch (error) {
-    console.error("[Email] Error sending notification:", error);
-    return false;
   }
+  return false;
+}
+
+/** mailto: link so a lead can still be sent from the visitor's own email app */
+export function mailtoFallback(data: { subject: string; fields: Record<string, string> }) {
+  const body = Object.entries(data.fields)
+    .filter(([k]) => !k.startsWith("Add to"))
+    .map(([k, v]) => `${k}: ${v}`)
+    .join("\n");
+  return `mailto:${LEAD_EMAIL}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`;
 }
 
 export function formatAutoQuoteEmail(quote: {
