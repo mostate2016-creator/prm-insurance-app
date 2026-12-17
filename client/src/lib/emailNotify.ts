@@ -5,17 +5,14 @@ export const WEB3FORMS_KEY = "5a5c11a3-b681-459c-91ee-b2d11eec0f9f";
 
 async function viaWeb3Forms(data: { subject: string; fields: Record<string, string> }) {
   if (!WEB3FORMS_KEY) return false;
-  const res = await fetch("https://api.web3forms.com/submit", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify({
-      access_key: WEB3FORMS_KEY,
-      subject: data.subject,
-      from_name: "prmins.com Leads",
-      ...(data.fields["Email"] ? { replyto: data.fields["Email"] } : {}),
-      ...data.fields,
-    }),
-  });
+  // FormData = "simple" request (no CORS preflight), most reliable on phones.
+  const fd = new FormData();
+  fd.append("access_key", WEB3FORMS_KEY);
+  fd.append("subject", data.subject);
+  fd.append("from_name", "prmins.com Leads");
+  if (data.fields["Email"]) fd.append("replyto", data.fields["Email"]);
+  for (const [k, v] of Object.entries(data.fields)) fd.append(k, v);
+  const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
   const result = await res.json();
   return result.success === true || result.success === "true";
 }
