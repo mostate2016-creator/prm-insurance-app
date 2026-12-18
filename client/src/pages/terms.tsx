@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SiteNav } from "@/components/SiteNav";
 import { ArrowLeft } from "lucide-react";
 import { PerplexityAttribution } from "@/components/PerplexityAttribution";
 import { LegalFooterLinks } from "@/components/LegalFooterLinks";
@@ -17,6 +18,7 @@ export default function TermsPage() {
           </Link>
         </div>
       </header>
+      <SiteNav />
 
       <main className="flex-1">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10 text-sm leading-relaxed text-foreground">

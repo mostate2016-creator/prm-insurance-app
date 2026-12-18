@@ -13,6 +13,7 @@ import LifePage from "@/pages/life";
 import PrivacyPolicyPage from "@/pages/privacy-policy";
 import TermsPage from "@/pages/terms";
 import { ChatWidget } from "@/components/ChatWidget";
+import ShowMeCoveragePage from "@/pages/show-me-coverage";
 
 function AppRouter() {
   return (
@@ -24,6 +25,7 @@ function AppRouter() {
       <Route path="/life" component={LifePage} />
       <Route path="/privacy-policy" component={PrivacyPolicyPage} />
       <Route path="/terms" component={TermsPage} />
+      <Route path="/show-me-coverage" component={ShowMeCoveragePage} />
       <Route component={NotFound} />
     </Switch>
   );
