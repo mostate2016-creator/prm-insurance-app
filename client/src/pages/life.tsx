@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SiteNav } from "@/components/SiteNav";
 import { ArrowLeft, Heart, Phone, ShieldCheck, Clock, MapPin } from "lucide-react";
 import { LifeChat } from "@/components/LifeChat";
 import { LegalFooterLinks } from "@/components/LegalFooterLinks";
@@ -17,6 +18,7 @@ export default function LifePage() {
           </a>
         </div>
       </header>
+      <SiteNav />
 
       <section className="bg-primary text-primary-foreground py-6 sm:py-8">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">

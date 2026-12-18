@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "wouter";
+import { SiteNav } from "@/components/SiteNav";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useMutation } from "@tanstack/react-query";
@@ -114,6 +115,7 @@ export default function AutoQuotePage() {
             </Link>
           </div>
         </header>
+      <SiteNav />
         <main className="flex-1 flex items-center justify-center px-4">
           <div className="text-center max-w-md">
             <CheckCircle2 className="w-16 h-16 text-green-600 dark:text-green-400 mx-auto mb-4" />
@@ -150,6 +152,7 @@ export default function AutoQuotePage() {
           </div>
         </div>
       </header>
+      <SiteNav />
 
       <main className="flex-1 py-8">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">

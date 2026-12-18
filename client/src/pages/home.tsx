@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SiteNav } from "@/components/SiteNav";
 import { Car, Home, Heart, Phone, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -40,6 +41,7 @@ export default function HomePage() {
           </a>
         </div>
       </header>
+      <SiteNav />
 
       {/* Hero */}
       <section className="bg-primary text-primary-foreground py-12 sm:py-16">
