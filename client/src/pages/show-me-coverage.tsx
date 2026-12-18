@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "wouter";
 import { SiteNav } from "@/components/SiteNav";
 import {
@@ -9,6 +9,7 @@ import {
   Phone,
   MessageSquare,
   ChevronDown,
+  Mail,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -246,6 +247,69 @@ function ArchiveItem({ story }: { story: Story }) {
   );
 }
 
+const BEEHIIV_FORM_ID = "3f9ad1fc-4f75-4d35-9141-31c672988ae1";
+const BEEHIIV_SUBSCRIBE_URL = "https://jessys-newsletter-8036c3.beehiiv.com/subscribe";
+
+function NewsletterSignup() {
+  const embedRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const container = embedRef.current;
+    if (!container) return;
+    // React doesn't execute <script> tags from JSX/innerHTML, so mount the loader by hand.
+    container.replaceChildren();
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://subscribe-forms.beehiiv.com/v3/loader.js";
+    script.setAttribute("data-beehiiv-form", BEEHIIV_FORM_ID);
+    container.appendChild(script);
+    return () => {
+      // Clear everything the loader rendered so revisiting the route never duplicates the form.
+      container.replaceChildren();
+    };
+  }, []);
+
+  return (
+    <Card className="mb-6 shadow-sm border-primary/20" data-testid="card-newsletter-signup">
+      <CardContent className="p-5 sm:p-6">
+        <div className="flex items-start gap-3">
+          <span
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"
+            aria-hidden="true"
+          >
+            <Mail className="w-4 h-4" />
+          </span>
+          <div className="min-w-0">
+            <h2 className="text-base sm:text-lg font-bold leading-tight text-foreground">
+              Get Show-Me Coverage in your inbox
+            </h2>
+            <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+              Get our daily plain-English Missouri insurance update sent straight to your inbox every
+              weekday morning. Free, local, no spam — unsubscribe anytime.
+            </p>
+          </div>
+        </div>
+        <div className="mt-4 rounded-xl border border-border bg-white p-3">
+          <div ref={embedRef} data-testid="beehiiv-embed" />
+        </div>
+        <p className="mt-3 text-xs text-muted-foreground">
+          Prefer to subscribe on beehiiv?{" "}
+          <a
+            href={BEEHIIV_SUBSCRIBE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline inline-flex items-center gap-1"
+            data-testid="link-beehiiv-subscribe"
+          >
+            Subscribe here
+            <ExternalLink className="w-3 h-3" aria-hidden="true" />
+          </a>
+        </p>
+      </CardContent>
+    </Card>
+  );
+}
+
 export default function ShowMeCoveragePage() {
   const [feed, setFeed] = useState<Feed | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
@@ -324,6 +388,8 @@ export default function ShowMeCoveragePage() {
 
       <main className="flex-1">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
+          <NewsletterSignup />
+
           {status === "loading" && (
             <p className="text-sm text-muted-foreground text-center py-10" data-testid="text-loading">
               Loading today's story…
