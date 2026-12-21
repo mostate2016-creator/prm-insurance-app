@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "stories": [
+    {
+      "date": "2026-12-21",
+      "headline": "Home insurance rate hikes just hit a 6-year low — but your roof age matters more than ever",
+      "category": "Homeowners",
+      "summary": [
+        "After a rough couple of years of sticker shock, homeowners are finally catching a breather. A new year-end report from insurance platform Matic (looking at roughly three million quotes and policies) found that average rates on newly written U.S. home policies rose 4.8% through November 2026 — the slowest climb since 2020, and a big drop from the 18.7% jump back in 2024.",
+        "More companies are competing for business again, too. The average number of quotes available per shopper jumped 42% over the past year, and 12.9% of renewing homeowners actually saw their premium go down through November 30 — nearly three times the 4.4% share in 2023. Only five states still saw double-digit increases in 2026 (down from 17 in 2025), and Missouri wasn't one of them.",
+        "Here's the catch heading into 2027: insurers are pricing individual houses way more closely than broad state averages. Matic found that homes with roofs 11 to 15 years old averaged about 12% higher premiums than homes with roofs 1 to 5 years old, and carriers are leaning heavily on aerial imagery and property-level details to decide what they'll charge."
+      ],
+      "missouri_impact": [
+        "If you haven't shopped your homeowners policy in the last year or two, 2027 is a much better time to compare — more carriers are back writing policies and quote options are up 42%.",
+        "Two houses on the same street in Nixa or Springfield can get very different quotes right now depending on roof age, prior claims, and what shows up on aerial photos (like overhanging tree limbs or worn shingles).",
+        "If you recently replaced your roof after a Missouri hail or wind storm, make sure your agent has the exact completion date and invoice on file — a newer roof can make a noticeable difference on your renewal.",
+        "Even with rate hikes slowing down, home insurance still takes a real bite out of the monthly budget — Matic cited data showing the average home premium now tops the average property tax bill in two-thirds of U.S. counties — so reviewing your deductibles and discounts before renewal is worth 10 minutes."
+      ],
+      "source_name": "Insurance Business",
+      "source_url": "https://www.insurancebusinessmag.com/us/news/property/home-insurance-rate-growth-hits-a-sixyear-low-but-five-states-still-saw-doubledigit-hikes-601468.aspx",
+      "cta_text": "Want us to double-check your roof details, deductibles, and renewal rate before 2027? Call or text us at (417) 258-8881 — no pressure, just straight answers from your local Nixa team."
+    },
     {
       "date": "2026-12-18",
       "headline": "Missed the Dec. 15 deadline? Missourians get an extra week to sign up for Jan. 1 health coverage",
