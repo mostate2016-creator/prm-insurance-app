@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stories": [
+    {
+      "date": "2026-12-22",
+      "headline": "Big Medicare changes hit Jan. 1 — discontinued plans, higher drug caps, and lower prices on 15 prescriptions",
+      "category": "Medicare",
+      "summary": [
+        "With January 1 right around the corner, a wave of Medicare changes is about to kick in across the country — and if you or your parents are on Medicare, a few of them are worth checking before New Year's Day. According to a new breakdown from Newsweek citing KFF and CMS data, about 3.1 million people in Medicare Advantage plans with drug coverage and 1.2 million in standalone Part D drug plans have plans terminating on December 31 as major carriers like Humana, UnitedHealth Group, and CVS Health trim offerings for 2027.",
+        "Costs are shifting in both directions. Standard Part B premiums are rising by $6.50 a month (which will eat into part of next year's 3.6% Social Security increase), while the maximum Part D drug deductible climbs from $615 to $700 and the annual out-of-pocket cap on covered Part D prescriptions rises by $300 to $2,400. KFF also estimates average monthly premiums for standalone Part D plans could jump from $34 to $51 for people who simply let their current plan roll over — with 2.4 million enrollees facing hikes of more than $50 a month.",
+        "There is some genuine relief mixed in, too. Starting January 1, new Medicare-negotiated prices take effect for 15 major prescription drugs — including Ozempic, Wegovy, Rybelsus, Trelegy Ellipta, Breo Ellipta, Janumet, and Otezla — which CMS estimates will save beneficiaries $685 million out of pocket in 2027. Medicare Advantage plans are also required to launch new electronic prior authorization systems on January 1 to cut down on paperwork delays."
+      ],
+      "missouri_impact": [
+        "If you got a non-renewal letter from your Medicare Advantage or Part D carrier, don't panic — even though annual open enrollment ended December 7, you have a Special Enrollment Period through February 28, 2027. Still, picking a new plan before January 1 is the best way to avoid a coverage gap.",
+        "If a discontinued plan goes untouched, Medicare automatically drops you back into Original Medicare — which does not include outpatient prescription drug coverage. Check your mail and your plan portal this week so you aren't caught off guard at the pharmacy counter in January.",
+        "Even if your plan is renewing, check your 2027 Part D drug premium and deductible now. With the out-of-pocket cap moving to $2,400 and many standalone drug plans raising rates, knowing your exact numbers up front prevents a surprise bill.",
+        "If you or a family member takes one of the 15 newly negotiated medications (like Ozempic, Trelegy Ellipta, or Janumet), ask your pharmacist or check your 2027 formulary — your copay or coinsurance could drop noticeably starting January 1."
+      ],
+      "source_name": "Newsweek",
+      "source_url": "https://www.newsweek.com/medicare-coverage-change-january-details-12845905",
+      "cta_text": "Not sure if your 2027 Medicare plan is changing or what your options look like? Call or text us at (417) 258-8881 — no pressure, just straight answers from your local Nixa team."
+    },
     {
       "date": "2026-12-21",
       "headline": "Home insurance rate hikes just hit a 6-year low — but your roof age matters more than ever",
