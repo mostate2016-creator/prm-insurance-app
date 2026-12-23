@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stories": [
+    {
+      "date": "2026-12-23",
+      "headline": "Missouri moves to ban car insurance hikes after not-at-fault crashes and hail claims",
+      "category": "Auto Insurance",
+      "summary": [
+        "Missouri regulators just took a major step toward stopping one of the most frustrating things drivers deal with: watching your car insurance bill jump after an accident that wasn't even your fault. Following a public comment period that wrapped up last week and a public hearing in Jefferson City on December 22, the Missouri Department of Commerce and Insurance (DCI) is advancing a two-rule auto rate overhaul led by proposed rule 20 CSR 500-2.650.",
+        "Under the proposal, private-passenger auto insurers in Missouri would be banned from charging you more because of a not-at-fault claim — whether they try to do it through a direct surcharge, bumping you into a pricier tier, or tweaking a rating algorithm. The rule defines a not-at-fault accident as one where you are less than 50% at fault or reimbursed by another party, and explicitly covers weather-related damage, hits to a legally parked car, and rear-end or hit-and-run crashes where you don't have a moving-violation conviction.",
+        "The package also pushes for more transparency. Carriers would have to show real actuarial data backing up every rate and rating variable they file with the state, and any renewal notice showing a rate hike from an at-fault incident would have to spell out the exact incident that caused it. Both rules are slated to take effect for Missouri policies issued or renewed on or after January 1, 2028."
+      ],
+      "missouri_impact": [
+        "Weather, hail, and parked-car claims are specifically named: if finalized as written, insurers won't be able to penalize your rate down the road just because a Missouri storm or a parking-lot hit-and-run damaged your vehicle.",
+        "No more back-door surcharges: the rule blocks carriers from raising your price after a not-at-fault claim through tier changes or reclassification, not just obvious line-item fees.",
+        "Clearer renewal notices: if your rate goes up because of an at-fault wreck or ticket, your carrier will have to tell you the specific incident behind the increase instead of leaving you guessing.",
+        "It doesn't kick in until January 1, 2028 — so right now, different carriers still treat not-at-fault and weather claims very differently at renewal. If your bill jumped after a claim that wasn't on you, shopping your options across multiple carriers today can still save you real money."
+      ],
+      "source_name": "Insurance Business",
+      "source_url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/missouri-targets-notatfault-surcharges-in-auto-rate-overhaul-598119.aspx",
+      "cta_text": "Seen your auto rate jump after a claim that wasn't your fault, or just want a second look at your policy? Call or text us at (417) 258-8881 — we'll walk through your options straight up."
+    },
     {
       "date": "2026-12-22",
       "headline": "Big Medicare changes hit Jan. 1 — discontinued plans, higher drug caps, and lower prices on 15 prescriptions",
