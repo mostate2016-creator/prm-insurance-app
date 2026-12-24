@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stories": [
+    {
+      "date": "2026-12-24",
+      "headline": "Missouri bill aims to end the 'two-tone house' headache after storm siding damage",
+      "category": "Homeowners",
+      "summary": [
+        "Anyone in Missouri who has dealt with hail or wind damage knows this headache: a storm knocks a few panels of siding off your house, the original siding was discontinued years ago, and your insurer only pays to patch the damaged section — leaving you with a mismatched, two-tone exterior. Ahead of the January 2027 legislative session, Missouri Representative Jaclyn Zimmermann has prefiled House Bill 378 for the 104th General Assembly — her third try at putting a siding-matching rule into state law.",
+        "HB 378 would add Section 379.970 to Missouri's Revised Statutes to require insurers to act when storm-damaged siding cannot be matched in quality, color, and size. Under a standard homeowners policy, the carrier would have to replace all the siding on the structure so it conforms to a reasonably uniform appearance. Under a dwelling-owners policy, the carrier would have to pay an amount equal to what it would have paid if the covered damage had occurred on all siding on the structure.",
+        "This is the third time Zimmermann has pushed the measure after HB 908 stalled in 2025 and HB 2250 drew public testimony from homeowners stuck with mismatched siding on three sides of their homes before stalling in the House Insurance Committee in 2026. Missouri's Department of Commerce and Insurance issued a siding-matching bulletin back in 2001 after major St. Louis hailstorms, and HB 378 would put that standard into statute for policies issued, continued, or renewed on or after January 1, 2028."
+      ],
+      "missouri_impact": [
+        "No more patchwork exteriors if it becomes law: if a covered storm damages discontinued siding that can't be matched in quality, color, and size, your homeowners carrier would have to replace all the siding for a uniform look instead of just patching the broken panels.",
+        "Landlords and dwelling policies are included too: under a dwelling-owners policy, the insurer would have to pay the equivalent of full-siding covered damage rather than only the damaged strip.",
+        "It is still a proposal — not law yet: HB 378 is expected to be referred to committee when the 104th General Assembly convenes in January 2027, no floor vote has been scheduled, and it would apply to policies starting January 1, 2028.",
+        "Check your policy before spring storm season: right now, siding and roof matching varies widely from one carrier to another. Because we work with multiple carriers, we can review how your current home policy handles storm matching and compare options for you."
+      ],
+      "source_name": "Insurance Business",
+      "source_url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/missouri-lawmaker-tries-third-time-to-end-the-twotone-house-problem-599962.aspx",
+      "cta_text": "Not sure if your home policy covers matching siding or roof panels after a Missouri storm? Call or text us at (417) 258-8881 — we'll walk through your options straight up."
+    },
     {
       "date": "2026-12-23",
       "headline": "Missouri moves to ban car insurance hikes after not-at-fault crashes and hail claims",
