@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
+    {
+      "date": "2026-12-25",
+      "headline": "7 in 10 homeowners skip asking about a simple home-and-auto bundle that averages $500 a year in savings",
+      "category": "Homeowners",
+      "summary": [
+        "With both home and car insurance squeezing family budgets across Missouri — U.S. Bureau of Labor Statistics data shows auto insurance jumped 56% between 2020 and 2026, and a Realtor.com survey found 75% of homeowners worry their home policy could soon become unaffordable — you'd think everyone would be asking for every discount on the table. Yet a new Moneywise report highlighting two years of data from insurance comparison platform Luva found that roughly 7 in 10 homeowners shopping for auto insurance never even ask for a home insurance quote to bundle.",
+        "That's real money left behind. According to Luva's research, bundling home and auto brings down median auto quotes by 12.9% and median home quotes by 14.8% — roughly $500 a year in savings for most homeowners. Nearly 1 in 5 homeowners (18%) admitted they never even checked whether bundling was available or worth it when they bought their policy.",
+        "Why do so many folks skip it? Many assume a shorter insurance history, less-than-perfect credit, or a ticket or fender-bender on their record automatically disqualifies them, or they're just focused on getting their car insured and forget to ask about the house. As Luva's editorial director Kacie Saxer-Taulbee pointed out, those bumps don't automatically take bundling off the table — and the only way to know is to run the numbers side by side on identical coverage."
+      ],
+      "missouri_impact": [
+        "Roughly $500 a year is on the table: Luva's data shows bundling cuts median auto quotes by 12.9% and median home quotes by 14.8%, which can take real sting out of Missouri's storm-driven home and auto renewals.",
+        "Don't rule yourself out before checking: even if you've had a ticket, an accident, a shorter insurance history, or credit that isn't spotless, bundling can still beat paying two separate standalone policies.",
+        "Always compare apples to apples: bundling isn't guaranteed to win every single time, and it doesn't freeze your rate forever. Compare both bundled and standalone totals using the exact same coverage limits and deductibles so 'savings' doesn't quietly mean less protection.",
+        "Let one office shop both ways for you: because we work with multiple carriers here in Nixa, we can run bundled and standalone quotes side by side for your home and vehicles and show you straight up which setup actually saves you more."
+      ],
+      "source_name": "Moneywise",
+      "source_url": "https://moneywise.com/a/ch-synd/homeowners-insurance-bundling-savings-auto",
+      "cta_text": "Want us to check whether bundling your home and auto — or splitting them across carriers — saves your family money? Call or text us at (417) 258-8881 and we'll run the numbers straight up."
+    },
     {
       "date": "2026-12-24",
       "headline": "Missouri bill aims to end the 'two-tone house' headache after storm siding damage",
