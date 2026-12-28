@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "stories": [
+    {
+      "date": "2026-12-28",
+      "headline": "Car insurance prices are finally leveling off — but don't just auto-renew in January",
+      "category": "Auto Insurance",
+      "summary": [
+        "Here's some news I've been waiting a long time to share: car insurance prices are finally starting to flatten out. According to AutoGuide, the Insurance Information Institute (Triple-I) and Milliman forecast that U.S. personal auto insurers' premiums will actually shrink 0.6% in 2026 — the second-lowest rate in more than 15 years, after a couple of rough years of big hikes.",
+        "Now for the catch. That doesn't mean everybody's bill is going down. Insurify projects the average full-coverage policy will hit $2,242 a year by the end of 2026, with premiums still rising in 32 states. Pricier repairs, all the tech packed into newer vehicles, and more expensive claims are still pushing costs up in a lot of places.",
+        "With a bunch of policies renewing in January, the advice is simple and it's the same thing I tell folks here in Nixa every day: don't assume your current company is still giving you the best deal. Compare a few quotes with the same coverage, ask about every discount, and make sure there's no gap if you switch."
+      ],
+      "missouri_impact": [
+        "If your auto policy renews in January, look at the new price before it auto-renews — a calmer market means companies are competing for good drivers again.",
+        "Compare apples to apples: same liability limits, same deductibles. A cheaper quote with half the coverage isn't a deal when you're dealing with a wreck on 160 or 14.",
+        "Ask about bundling your home and auto, safe-driver, and low-mileage discounts — those add up fast for Missouri families with teen drivers or long commutes.",
+        "If you do switch, make sure the new policy starts before the old one ends and check for any cancellation fee — a lapse in coverage can cost you more down the road."
+      ],
+      "source_name": "AutoGuide",
+      "source_url": "https://www.autoguide.com/auto/car-insurance-rates-may-level-off-in-2027-in-some-states-at-least-44643511",
+      "cta_text": "Renewal coming up in January? Let us do the shopping for you. We're a local Nixa office with multiple carriers to check pricing — call or text Pritchett Agency at (417) 258-8881 and we'll make sure you're not overpaying."
+    },
     {
       "date": "2026-12-25",
       "headline": "7 in 10 homeowners skip asking about a simple home-and-auto bundle that averages $500 a year in savings",
