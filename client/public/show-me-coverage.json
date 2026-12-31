@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
+    {
+      "date": "2026-12-31",
+      "headline": "Missouri's insurance companies get a new leader — and car thefts and lawsuit costs top their 2027 to-do list",
+      "category": "Missouri News",
+      "summary": [
+        "Here's a heads-up on what could shape your insurance bills next year. Starting Jan. 1, former Missouri public counsel Hampton Williams takes over as executive director of the Missouri Insurance Coalition, the trade group representing more than 85 insurance companies and related organizations doing business in our state. He replaces Brandon Koch, who has led the group since 2019 and will stay on as government affairs director, according to the Jefferson City News Tribune.",
+        "The timing matters because the 2027 legislative session is right around the corner, and the coalition laid out what it plans to push for in Jefferson City. That includes an Auto Theft Prevention Commission to fund grants for preventing and prosecuting car thefts, and a proposal called the CARJACK Act that would make it a felony to make, sell, or possess devices that clone car keys or relay key fob signals. They're also working with the Missouri Department of Commerce and Insurance on stronger insurance fraud enforcement.",
+        "The other big piece is lawsuit costs. The coalition wants to shorten the time limit for filing liability claims, require disclosure of third-party litigation funding, and base medical damages on the actual cost of care. It pointed to a U.S. Chamber of Commerce study estimating Missouri's tort costs at $11.6 billion in 2025, or $4,541 per household. On the health side, it's backing more hospital billing transparency and a medical fee schedule for workers' comp — Missouri is one of four states without one, according to the coalition."
+      ],
+      "missouri_impact": [
+        "Car thefts and fraud get baked into what everybody pays for auto insurance, so a crackdown on key-cloning and fob-relay devices is worth watching if you drive a newer vehicle.",
+        "None of this is law yet — these are proposals for the 2027 session, so don't expect your rates to change overnight because of them.",
+        "Business owners: a workers' comp medical fee schedule could affect what injured-worker claims cost over time, which is part of what drives your premium.",
+        "The things you control still matter most today: lock your car, keep your key fob secure, and review your coverage once a year so you're not overpaying."
+      ],
+      "source_name": "Jefferson City News Tribune",
+      "source_url": "https://www.newstribune.com/news/2026/dec/31/former-missouri-public-counsel-to-lead-insurance/",
+      "cta_text": "Want to make sure you're not overpaying heading into 2027? We're a local Nixa office with multiple carriers to check pricing — call or text Pritchett Agency at (417) 258-8881 and we'll walk through your options in plain English."
+    },
     {
       "date": "2026-12-30",
       "headline": "Missouri lands on the list of 8 states at risk of a home insurance crisis — here's what that means for you",
