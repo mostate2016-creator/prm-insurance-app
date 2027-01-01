@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
+    {
+      "date": "2027-01-01",
+      "headline": "Happy New Year — Medicare costs tick up starting today. Here are your 2027 Part A and Part B numbers",
+      "category": "Medicare",
+      "summary": [
+        "Happy New Year from all of us in Nixa! If you or your folks are on Medicare, today's the day the new 2027 costs kick in. Back on Nov. 17, the Centers for Medicare & Medicaid Services (CMS) released the official numbers, and now they're real.",
+        "The standard monthly Part B premium — the part that covers doctor visits, outpatient care, and medical equipment — goes to $209.40, up $6.50 from $202.90 last year. The Part B annual deductible rises $9, from $283 to $292. CMS says the increase is mainly due to projected increases in healthcare spending. Higher-income folks pay more: single filers with income over $112,000 (or joint filers over $224,000) pay a monthly adjustment on top, starting at $293.10 a month total.",
+        "On the hospital side, the Part A inpatient deductible is now $1,776 per benefit period, up $40 from $1,736. If a hospital stay runs long, the daily coinsurance for days 61 through 90 is $444 (up from $434), and skilled nursing facility coinsurance for days 21 through 100 is $222 a day (up from $217). Most people — about 99% — still don't pay a Part A premium at all."
+      ],
+      "missouri_impact": [
+        "If your Part B premium comes out of your Social Security check, expect it to show $209.40 for most people in 2027 — that $6.50 bump eats into part of your cost-of-living raise.",
+        "Your first $292 of Part B-covered care this year is on you before Medicare starts paying its share, so don't be surprised by that first doctor bill in January.",
+        "A single hospital stay now carries a $1,776 Part A deductible. If you don't have a Medicare Supplement or Advantage plan that helps with that, it's worth knowing before you need it.",
+        "If your income put you in a higher bracket, check your Social Security notice for your exact Part B amount — those adjustments start at $293.10 a month and go up from there."
+      ],
+      "source_name": "Centers for Medicare & Medicaid Services (CMS)",
+      "source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "cta_text": "Not sure how these new Medicare numbers hit your budget or whether your plan still fits? Call or text us at (417) 258-8881 — we'll sit down with you right here in Nixa and walk through it in plain English."
+    },
     {
       "date": "2026-12-31",
       "headline": "Missouri's insurance companies get a new leader — and car thefts and lawsuit costs top their 2027 to-do list",
